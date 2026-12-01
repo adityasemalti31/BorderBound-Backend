@@ -104,6 +104,12 @@ app.use("/api/leaderboard", require("./src/routes/leaderboard.routes"));
 app.use("/api/admin", require("./src/routes/admin.routes"));
 app.use("/api/config", require("./src/routes/config.routes"));
 
+
+app.use(
+  "/api/contestant-migration",
+  require("./contestantMigration.routes")
+);
+
 // Central Error Handler
 app.use(errorHandler);
 
